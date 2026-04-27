@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers ALBANIA</title>
+    <link rel="icon" type="image/x-icon" href="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/sneakers-store-brand-logo%2C-sneaker-store-logo-design-template-cd4d67885f338eb3623ea9e1a7d92328_screen.jpg?ts=1695153682">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header compact-header">
+        <div class="container">
+            <div class="logo">
+            <img class="logo" src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/sneakers-store-brand-logo%2C-sneaker-store-logo-design-template-cd4d67885f338eb3623ea9e1a7d92328_screen.jpg?ts=1695153682" alt="Logo">
+            </div>
+            
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Kerko modelin...">
+            </div>
+            
+            <div class="user-actions">
+                <button class="cart-btn" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kategoritë e shpejta -->
+    <div class="quick-filters">
+        <a class="quick-filter-btn active" href="#products" data-model="all">Të gjitha</a>
+        <a class="quick-filter-btn" href="#products" data-model="Nike">Nike</a>
+        <a class="quick-filter-btn" href="#products" data-model="Adidas">Adidas</a>
+        <a class="quick-filter-btn" href="#products" data-model="Puma">Puma</a>
+        <a class="quick-filter-btn" href="#products" data-model="Louis Vuitton">Louis Vuitton</a>
+        <a class="quick-filter-btn" href="#products" data-model="Dior">Dior</a>
+        <a class="quick-filter-btn" href="#products" data-model="Vans">Vans</a>
+        <a class="quick-filter-btn" href="#products" data-model="Valentino">Valentino</a>
+        <a class="quick-filter-btn" href="#products" data-model="Versace">Versace</a>
+    </div>
+
+    <!-- Pjesa kryesore -->
+    <main class="main-content mobile-optimized">
+        <div class="container">
+            <!-- Produktet Just In -->
+            <section class="featured-products">
+                <div class="section-title">
+                    <h2 >Just In</h2>
+                    <a href="#all-products" class="see-all">Shiko të gjitha</a>
+                </div>
+                
+                <div class="nike-style-grid" id="just-in-products">
+                    <!-- Produktet do të shfaqen këtu nga JavaScript -->
+                </div>
+                
+                <div id="products"></div>
+            </section>
+            
+            <!-- Të gjitha produktet -->
+            <section class="brand-models-section">
+                <div class="section-title">
+                    <h2 >Koleksioni ynë</h2>
+                    <div class="sort-options">
+                        <select id="sort-select">
+                            <option value="random">Të rastësishme</option>
+                            <option value="price-low">Çmimi: Nga me te ultat</option>
+                            <option value="price-high">Çmimi: Nga me te lartat</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="nike-style-grid" id="all-products">
+                    <!-- Të gjitha produktet do të shfaqen këtu nga JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Shporta -->
+    <div class="simple-cart" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Shporta juaj</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items-container">
+            <div class="empty-cart-message">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Shporta juaj është e zbrazët</p>
+                <small>Shtoni produkte për të filluar</small>
+            </div>
+        </div>
+        
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Nëntotali</span>
+                <span id="subtotal-price">0.00 Lekë</span>
+            </div>
+            <div class="summary-row">
+                <span>Transporti</span>
+                <span>Falas</span>
+            </div>
+            <div class="summary-row total">
+                <span>Totali</span>
+                <span id="total-price">0.00 Lekë</span>
+            </div>
+        </div>
+        
+        <div class="cart-footer">
+            <button class="checkout-btn" id="checkout-btn">
+                <i class="fab fa-whatsapp"></i> Porosit në WhatsApp
+            </button>
+            <button class="continue-shopping" id="continue-shopping">
+                <i class="fas fa-arrow-left"></i> Vazhdo blerjen
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal për Zgjedhjen e Ngjyrave dhe Madhësive -->
+    <div class="product-modal" id="product-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-shoe-prints"></i> Zgjidhni opsionet</h3>
+                <button class="close-modal" id="close-product-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="product-preview">
+                    <img id="modal-product-image" src="" alt="Produkti">
+                    <div class="product-info">
+                        <h4 id="modal-product-name">Emri i produktit</h4>
+                        <div class="product-brand" id="modal-product-brand">Marka</div>
+                        <div class="product-price" id="modal-product-price">0.00 Lekë</div>
+                    </div>
+                </div>
+                
+                <div class="color-selection">
+                    <h4><i class="fas fa-palette"></i> Zgjidhni ngjyrën</h4>
+                    <div class="colors-grid" id="colors-container">
+                        <!-- Ngjyrat do të shfaqen këtu -->
+                    </div>
+                </div>
+                
+                <div class="size-selection">
+                    <h4><i class="fas fa-ruler"></i> Zgjidhni madhësinë</h4>
+                    <div class="sizes-grid" id="sizes-container">
+                        <!-- Madhësitë do të shfaqen këtu -->
+                    </div>
+                </div>
+                
+                <div class="quantity-selection">
+                    <h4><i class="fas fa-list-ol"></i> Sasia</h4>
+                    <div class="quantity-selector">
+                        <button class="quantity-btn minus" id="decrease-quantity">-</button>
+                        <input type="number" id="product-quantity" value="1" min="1" max="10">
+                        <button class="quantity-btn plus" id="increase-quantity">+</button>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="cancel-btn" id="cancel-product">Anulo</button>
+                    <button class="add-to-cart-btn" id="add-to-cart-modal">
+                        <i class="fas fa-shopping-cart"></i> Shto në Shportë
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- WhatsApp Modal -->
+    <div class="whatsapp-modal" id="whatsapp-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fab fa-whatsapp"></i> Dërgo porosinë</h3>
+                <button class="close-modal" id="close-whatsapp-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="order-summary" id="whatsapp-order-summary">
+                    <!-- Përmbledhja e porosisë -->
+                </div>
+                
+                <div class="customer-details">
+                    <h4>Detajet tuaja</h4>
+                    <div class="form-group">
+                        <input type="text" id="customer-name" placeholder="Emri i plotë" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="customer-phone" placeholder="Numri i telefonit" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="customer-address" placeholder="Adresa e plotë e dërgesës" rows="3" required></textarea>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="cancel-btn" id="cancel-order">Anulo</button>
+                    <button class="send-btn" id="send-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Dërgo në WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-store"></i> Rreth nesh</h4>
+                    <p>Dyqani më i madh në Shqipëri me një shumllojshmëri modelesh dhe markave të brandeve të ndryshme, me një cilësi të garantuar.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4><i class="fas fa-phone"></i> Kontakt</h4>
+                    <p>+355 XX XXX XXXX</p>
+                    <p>Sneakers ALBANIA@kepucet.al</p>
+                    <p>Tirana, Shqipëri</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Dyqani i Këpucëve. Të gjitha të drejtat e rezervuara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1042 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Nike Air Max 270 React",
+            "description": "Këpucë sportive me teknologjinë Air Max",
+            "price": 4500,
+            "image": "https://static.ftshp.digital/img/p/3/2/4/1/0/6/324106-full_product.jpg",
+            "category": "",
+            "justIn": true,
+            "available": false,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://static.ftshp.digital/img/p/3/2/4/1/0/6/324106-full_product.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://img.eobuwie.cloud/eob_product_512w_512h(0/c/3/2/0c32bc4ad0cc08da64fb7dba3653bb7804c062b9_0000208129886_05_rz.jpg,jpg)/pantofi-nike-air-max-270-react-wtr-cd2049-001-black-metallic-silver.jpg"
+                },
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://imgnike-a.akamaihd.net/1300x1300/0096257TA8.jpg"
+                }
+            ],
+            "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "38": ["E bardhë", "E zezë"],
+                "39": ["E bardhë", "E zezë", "Gri"],
+                "40": ["E bardhë", "Gri"],
+                "41": ["E bardhë", "E zezë"],
+                "42": ["E bardhë", "E zezë", "Gri"],
+                "43": ["E bardhë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 2,
+            "brand": "Adidas",
+            "model": "Adidas",
+            "name": "Adidas Superstar",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_600,w_600/1946366_originals_ss25_the_original_catlp_franchise_tc_Superstar_DT_TB_a633df4c0f.jpg",
+            "category": "",
+            "justIn": true,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://alfastoreec.com/cdn/shop/files/MinimalistSquarePhotoInstagramPost_96.png?v=1705506167"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/superstar_desktop_3192029bf4.jpg"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#4169E1",
+                    "image": "https://assets.adidas.com/images/w_1880,f_auto,q_auto/2ba4c05beaaf4a76a980444c85adf83d_9366/JI0145_01_00_standard.jpg"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 3,
+            "brand": "New Balance",
+            "model": "New Balance",
+            "name": "New Balance 550",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://nb.scene7.com/is/image/NB/bb550pb1_nb_02_i?$pdpflexf2$&wid=440&hei=440",
+            "category": "",
+            "justIn": true,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://i.ytimg.com/vi/Rkm9gJ8zbUo/maxresdefault.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://nb.scene7.com/is/image/NB/bb550bbb_nb_02_i?$pdpflexf2$&wid=440&hei=440"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E kuqe", "E zezë"],
+                "30": ["E kuqe"],
+                "32": ["E zezë"],
+                "34": ["E kuqe", "E zezë"]
+            }
+        },
+        {
+            "id": 4,
+            "brand": "Louis Vuitton",
+            "model": "Louis Vuitton",
+            "name": "Louis Vuitton" ,
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPjn_paJUj56l_xTw99bkx65ZT2AIZ03jRGw&s",
+            "category": "",
+            "justIn": true,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://5.imimg.com/data5/ANDROID/Default/2023/7/330615725/EY/WL/OE/192473731/product-jpeg.jpg"
+                },
+                {
+                    "name": "Jeshile",
+                    "code": "#228B22",
+                    "image": "https://www.crepslocker.com/cdn/shop/products/Louis-Vuitton-LV-Trainer-_54_-White-Green-Sneaker-Crepslocker-Front.jpg?v=1673360655&width=1200"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["Gri"],
+                "41": ["Gri", "Jeshile"],
+                "42": ["Jeshile"],
+                "43": ["Gri", "Jeshile"],
+                "44": ["Gri"],
+                "45": ["Jeshile"]
+            }
+        },
+        {
+            "id": 5,
+            "brand": "Dior",
+            "model": "Dior",
+            "name": "Dior B22",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/070/094/282/original/883976_01.jpg.jpeg?action=crop&width=750",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://images.stockx.com/images/Dior-B22-White-Silver-Product.jpg?fit=fill&bg=FFFFFF&w=480&h=320&q=60&dpr=1&trim=color&updated_at=1738193358"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/070/094/282/original/883976_01.jpg.jpeg?action=crop&width=750"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#4169E1",
+                    "image": "https://www.crepslocker.com/cdn/shop/products/Dior-B22-Blue-Grey-Calfskin-Trainer-Crepslocker-Front_766371b4-8c22-4f27-aea7-4df4d50821dd.jpg?v=1676624800"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 6,
+            "brand": "Vans",
+            "model": "Vans",
+            "name": "Vans Old Skool",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://www.workingclassheroes.co.uk/images/products/archive/o/ol/oldskoolblkwht.jpg?width=1998&height=1998&quality=85&mode=pad&format=webp&bgcolor=ffffff",
+            "category": "Baby/Toddler Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://assets.vans.com/image/upload/q_auto:best,f_auto:image,d_na.png/v1768351144/SP26_01152026_LP_Womens_LinkedCards-All-Up-01-01_Desktop_357x455_Image"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://www.workingclassheroes.co.uk/images/products/archive/o/ol/oldskoolblkwht.jpg?width=1998&height=1998&quality=85&mode=pad&format=webp&bgcolor=ffffff"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E kuqe", "E zezë"],
+                "30": ["E kuqe"],
+                "32": ["E zezë"],
+                "34": ["E kuqe", "E zezë"]
+            }
+        },
+        {
+            "id": 7,
+            "brand": "Valentino",
+            "model": "Valentino",
+            "name": "Valentino VL7N",
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://cdn.salla.sa/RvPxw/87d66fbc-6cf1-4cf4-bd89-f6f0b49a3c14-888.75x1000-Z7iK4U1Oy6YYgFzWWM517bL4E4tf5juH8MPYVn1f.jpg",
+            "category": "Trail Racing Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://cdn-images.italist.com/image/upload/t_medium_mobile_dpr_2_q_auto_v_2,f_auto/abda5fd872924b9c9177eb5e4a8ba122.jpg"
+                },
+                {
+                    "name": "Jeshile",
+                    "code": "#228B22",
+                    "image": "https://media2.symbol.fashion/aio-images/f8/82/f88267c7c41612fc01ae289e9862ea6b/d001e929-76fa-479a-80fd-6a9a22f4c1b5.jpg"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["Gri"],
+                "41": ["Gri", "Jeshile"],
+                "42": ["Jeshile"],
+                "43": ["Gri", "Jeshile"],
+                "44": ["Gri"],
+                "45": ["Jeshile"]
+            }
+        },
+        {
+            "id": 8,
+            "brand": "Versace",
+            "model": "Versace",
+            "name": "Trigreca Sneakers",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://5.imimg.com/data5/SELLER/Default/2021/9/CB/WY/EB/113537169/b1041057-2a81-4e3c-b6bf-625ee0084728-500x500.jpg",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Sites-ver-master-catalog/default/dw1ff8e7a8/original/90_1020593-1A14615_2WY4P_20_BiggieBasketLeatherSneakers-Sneakers-Versace-online-store_0_2.jpg?sw=550&q=85&strip=true"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://5.imimg.com/data5/SELLER/Default/2021/9/CB/WY/EB/113537169/b1041057-2a81-4e3c-b6bf-625ee0084728-500x500.jpg"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 9,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Jordan 4 Retro",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-White-University-Red-Product.jpg?fit=fill&bg=FFFFFF&w=1200&h=857&q=60&dpr=1&trim=color&updated_at=1738193358",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-Red-Thunder-Product.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEBIREREVEhUWFRYYFRcVGBUVEhUVFxUWFhoVFhYYHighGBolGxUVITEhJTUrLi4uFx81ODMvNygtLisBCgoKDg0NFQ8PFSsdFR0tKy0tKy0tLSstLSs3Li0rLSstKy0tLSsrLS0tLS03LTcrLSsrNys3LSsrLS0tNystN//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABgIDBAUHCAH/xABDEAACAQMBBAcEBwUGBwEAAAABAgADBBEhBRIxUQYHEyJBYYEycZGhFCNCUnKSwReCseHwM2JjotHSFUNTVLLC8ST/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDtMREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQKK1VUVndgqqCWJ0AAGSSeWJi7K2tQuVL29VaoHHd4j8SnUes5r1o9M9+hVoWxHYpVFGvWJAV6uN76PSOcsRjLHBA0GmZy7Zu3q9tVFa3qlHHI8Rx3WHAg8jkSweqIkP6vOnKbRplWUU7imAXQeyw4b6Z1xniPDI5yYSBERAREQEREBERAREQEREBERAREQEREBERAREQERMTa20qdtRqV6zBUQZJ0yfAKvNicADxJEDLkL60Ol1KytWQsxq1lZUSm25UxjBffGqKM+0NfAa6iIXfXFW7Ublui09/UEk1CgOq73ANjyOPOQnaOzbi/N5tFkastNt6pirT30TiFWn7W6i+7gTrrKIrcXLVWBbAA0RF0p0147qL9kfMnUknJlOgGBMlKFM6JUKtyqDGfIMNJhXVJ0OHUrnhyPmDwMCRdA9rtbbRtKinjVRGHNKjCmw+DE+8Cep55K6F2TXG0bOimpavTJ8lRg7H0VWPpPWpkCIiAkco9Mrdtots5d41FGr6dnvgZNMHOSwHpnI8Jkv0usFqii15RD727guMb3Dd3uGc6YzOBK7ptkim+H/4hhWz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"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E kuqe", "E zezë"],
+                "30": ["E kuqe"],
+                "32": ["E zezë"],
+                "34": ["E kuqe", "E zezë"]
+            }
+        },
+        {
+            "id": 10,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Nike Air Force 1",
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://m.media-amazon.com/images/I/71qL9cJh-SL._AC_SL400_.jpg",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://m.media-amazon.com/images/I/71qL9cJh-SL._AC_SL400_.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw329a2312/nk/c90/f/7/9/4/9/c90f7949_b685_485e_8602_23f1d079cd3a.jpg?sw=210&sh=210&sm=fit"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["E zezë"],
+                "41": ["E bardhë", "E zezë"],
+                "42": ["E zezë"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E bardhë"],
+                "45": ["E zezë"]
+            }
+        },
+        {
+            "id": 11,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Nike Dunk Low",
+            "description": "Këpucë sportive me teknologjinë Air Max",
+            "price": 14500,
+            "image": "https://media.gq.com/photos/5ebd8feda46438436d8229c5/master/pass/benandjerrydunk-v2.jpg",
+            "category": "Sportive",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#B5B5B5",
+                    "image": "https://cdn.runrepeat.com/storage/gallery/product_content/25696/nike-dunk-low-fit-21438146-main.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://images.stockx.com/360/Nike-Dunk-Low-Retro-White-Black-2021/Images/Nike-Dunk-Low-Retro-White-Black-2021/Lv2/img01.jpg?w=480&q=60&dpr=1&updated_at=1644250003&h=320"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#166AF7",
+                    "image": "https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw2ca5be22/nk/e61/d/b/a/6/e/e61dba6e_5048_455e_a138_9876da6b734f.png"
+                }
+            ],
+            "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "38": ["E zezë"],
+                "39": ["E zezë", "Gri"],
+                "40": ["Blu", "Gri"],
+                "41": ["Blu", "E zezë"],
+                "42": ["Blu", "E zezë", "Gri"],
+                "43": ["Blu"],
+                "44": ["E zezë", "Blu"]
+            }
+        },
+        {
+            "id": 12,
+            "brand": "Adidas",
+            "model": "Adidas",
+            "name": "Adidas Ultraboost 22",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+            "category": "Vrapim",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Kafe",
+                    "code": "#BD3E00",
+                    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "name": "Jeshile",
+                    "code": "#228B22",
+                    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["Kafe", "Jeshile", "E kuqe"],
+                "40": ["E kuqe", "Jeshile"],
+                "41": ["Kafe", "Jeshile"],
+                "42": ["E kuqe", "Jeshile"],
+                "43": ["Kafe", "Jeshile"],
+                "44": ["Kafe", "E kuqe"]
+            }
+        },
+        {
+            "id": 13,
+            "brand": "Puma",
+            "model": "Puma",
+            "name": "Puma RS-X",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390776/53/fnd/EEA/fmt/png/RS-X-Efekt-PRM-Sneakers",
+            "category": "Baby/Toddler Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E zezë",
+                    "code": "#FF0000",
+                    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390776/53/fnd/EEA/fmt/png/RS-X-Efekt-PRM-Sneakers"
+                },
+                {
+                    "name": "E zezë & Portokalli",
+                    "code": "#000000",
+                    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_550,h_550/global/404328/04/sv01/fnd/EEA/fmt/png/RS-Surge-Vibrant-Sneakers-Unisex"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E zezë & Portokalli", "E zezë"],
+                "30": ["E zezë & Portokalli"],
+                "32": ["E zezë"],
+                "34": ["E zezë & Portokalli", "E zezë"]
+            }
+        },
+        {
+            "id": 14,
+            "brand": "Puma",
+            "model": "Puma",
+            "name": "Suede Classic",
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_550,h_550/global/399781/27/sv01/fnd/EEA/fmt/png/Suede-Classic-Sneakers-Unisex",
+            "category": "Trail Racing Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_550,h_550/global/399781/27/sv01/fnd/EEA/fmt/png/Suede-Classic-Sneakers-Unisex"
+                },
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://static.super-shop.com/1465338-puma-x-one-piece-suede-3-shoes-gray.jpg?t=fb"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["Gri"],
+                "41": ["Gri", "E bardhë"],
+                "42": ["E bardhë"],
+                "43": ["Gri", "E bardhë"],
+                "44": ["Gri"],
+                "45": ["E bardhë"]
+            }
+        },
+        {
+            "id": 15,
+            "brand": "Vans",
+            "model": "Vans",
+            "name": "Vans Sk8-Hi",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://shopnicekicks.com/cdn/shop/products/4039b154bc513f4b95100c846aef33d4_6e5ec4c5-3ceb-4517-8614-86742716d981_800x.jpg?v=1592602870",
+            "category": "Vrapim",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://shopnicekicks.com/cdn/shop/products/4039b154bc513f4b95100c846aef33d4_6e5ec4c5-3ceb-4517-8614-86742716d981_800x.jpg?v=1592602870"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://assets.vans.com/images/t_img/c_fill,g_center,f_auto,h_573,e_unsharp_mask:100,w_458/dpr_2.0/v1753917945/VN000D5IB8C-ALT1/Sk8Hi-Shoe-VANS-Black-White-ALT1.png"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#4169E1",
+                    "image": "https://www.titus-shop.com/cdn/shop/files/showimage_1b077e4a-962b-4a7e-81b4-eb9a9d47354d.jpg?v=1713508535"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 16,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Nike Air Max 270 React",
+            "description": "Këpucë sportive me teknologjinë Air Max",
+            "price": 4500,
+            "image": "https://static.ftshp.digital/img/p/3/2/4/1/0/6/324106-full_product.jpg",
+            "category": "",
+            "justIn": true,
+            "available": false,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://static.ftshp.digital/img/p/3/2/4/1/0/6/324106-full_product.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://img.eobuwie.cloud/eob_product_512w_512h(0/c/3/2/0c32bc4ad0cc08da64fb7dba3653bb7804c062b9_0000208129886_05_rz.jpg,jpg)/pantofi-nike-air-max-270-react-wtr-cd2049-001-black-metallic-silver.jpg"
+                },
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://imgnike-a.akamaihd.net/1300x1300/0096257TA8.jpg"
+                }
+            ],
+            "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "38": ["E bardhë", "E zezë"],
+                "39": ["E bardhë", "E zezë", "Gri"],
+                "40": ["E bardhë", "Gri"],
+                "41": ["E bardhë", "E zezë"],
+                "42": ["E bardhë", "E zezë", "Gri"],
+                "43": ["E bardhë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 17,
+            "brand": "Adidas",
+            "model": "Adidas",
+            "name": "Adidas Superstar",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/if_w_gt_600,w_600/1946366_originals_ss25_the_original_catlp_franchise_tc_Superstar_DT_TB_a633df4c0f.jpg",
+            "category": "",
+            "justIn": true,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://alfastoreec.com/cdn/shop/files/MinimalistSquarePhotoInstagramPost_96.png?v=1705506167"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/superstar_desktop_3192029bf4.jpg"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#4169E1",
+                    "image": "https://assets.adidas.com/images/w_1880,f_auto,q_auto/2ba4c05beaaf4a76a980444c85adf83d_9366/JI0145_01_00_standard.jpg"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 18,
+            "brand": "New Balance",
+            "model": "New Balance",
+            "name": "New Balance 550",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://nb.scene7.com/is/image/NB/bb550pb1_nb_02_i?$pdpflexf2$&wid=440&hei=440",
+            "category": "",
+            "justIn": true,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://i.ytimg.com/vi/Rkm9gJ8zbUo/maxresdefault.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://nb.scene7.com/is/image/NB/bb550bbb_nb_02_i?$pdpflexf2$&wid=440&hei=440"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E kuqe", "E zezë"],
+                "30": ["E kuqe"],
+                "32": ["E zezë"],
+                "34": ["E kuqe", "E zezë"]
+            }
+        },
+        {
+            "id": 19,
+            "brand": "Louis Vuitton",
+            "model": "Louis Vuitton",
+            "name": "Louis Vuitton" ,
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPjn_paJUj56l_xTw99bkx65ZT2AIZ03jRGw&s",
+            "category": "",
+            "justIn": true,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://5.imimg.com/data5/ANDROID/Default/2023/7/330615725/EY/WL/OE/192473731/product-jpeg.jpg"
+                },
+                {
+                    "name": "Jeshile",
+                    "code": "#228B22",
+                    "image": "https://www.crepslocker.com/cdn/shop/products/Louis-Vuitton-LV-Trainer-_54_-White-Green-Sneaker-Crepslocker-Front.jpg?v=1673360655&width=1200"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["Gri"],
+                "41": ["Gri", "Jeshile"],
+                "42": ["Jeshile"],
+                "43": ["Gri", "Jeshile"],
+                "44": ["Gri"],
+                "45": ["Jeshile"]
+            }
+        },
+        {
+            "id": 20,
+            "brand": "Dior",
+            "model": "Dior",
+            "name": "Dior B22",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/070/094/282/original/883976_01.jpg.jpeg?action=crop&width=750",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://images.stockx.com/images/Dior-B22-White-Silver-Product.jpg?fit=fill&bg=FFFFFF&w=480&h=320&q=60&dpr=1&trim=color&updated_at=1738193358"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/070/094/282/original/883976_01.jpg.jpeg?action=crop&width=750"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#4169E1",
+                    "image": "https://www.crepslocker.com/cdn/shop/products/Dior-B22-Blue-Grey-Calfskin-Trainer-Crepslocker-Front_766371b4-8c22-4f27-aea7-4df4d50821dd.jpg?v=1676624800"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 21,
+            "brand": "Vans",
+            "model": "Vans",
+            "name": "Vans Old Skool",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://www.workingclassheroes.co.uk/images/products/archive/o/ol/oldskoolblkwht.jpg?width=1998&height=1998&quality=85&mode=pad&format=webp&bgcolor=ffffff",
+            "category": "Baby/Toddler Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://assets.vans.com/image/upload/q_auto:best,f_auto:image,d_na.png/v1768351144/SP26_01152026_LP_Womens_LinkedCards-All-Up-01-01_Desktop_357x455_Image"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://www.workingclassheroes.co.uk/images/products/archive/o/ol/oldskoolblkwht.jpg?width=1998&height=1998&quality=85&mode=pad&format=webp&bgcolor=ffffff"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E kuqe", "E zezë"],
+                "30": ["E kuqe"],
+                "32": ["E zezë"],
+                "34": ["E kuqe", "E zezë"]
+            }
+        },
+        {
+            "id": 22,
+            "brand": "Valentino",
+            "model": "Valentino",
+            "name": "Valentino VL7N",
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://cdn.salla.sa/RvPxw/87d66fbc-6cf1-4cf4-bd89-f6f0b49a3c14-888.75x1000-Z7iK4U1Oy6YYgFzWWM517bL4E4tf5juH8MPYVn1f.jpg",
+            "category": "Trail Racing Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://cdn-images.italist.com/image/upload/t_medium_mobile_dpr_2_q_auto_v_2,f_auto/abda5fd872924b9c9177eb5e4a8ba122.jpg"
+                },
+                {
+                    "name": "Jeshile",
+                    "code": "#228B22",
+                    "image": "https://media2.symbol.fashion/aio-images/f8/82/f88267c7c41612fc01ae289e9862ea6b/d001e929-76fa-479a-80fd-6a9a22f4c1b5.jpg"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["Gri"],
+                "41": ["Gri", "Jeshile"],
+                "42": ["Jeshile"],
+                "43": ["Gri", "Jeshile"],
+                "44": ["Gri"],
+                "45": ["Jeshile"]
+            }
+        },
+        {
+            "id": 23,
+            "brand": "Versace",
+            "model": "Versace",
+            "name": "Versace Sneakers",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://5.imimg.com/data5/SELLER/Default/2021/9/CB/WY/EB/113537169/b1041057-2a81-4e3c-b6bf-625ee0084728-500x500.jpg",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Sites-ver-master-catalog/default/dw1ff8e7a8/original/90_1020593-1A14615_2WY4P_20_BiggieBasketLeatherSneakers-Sneakers-Versace-online-store_0_2.jpg?sw=550&q=85&strip=true"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://5.imimg.com/data5/SELLER/Default/2021/9/CB/WY/EB/113537169/b1041057-2a81-4e3c-b6bf-625ee0084728-500x500.jpg"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        },
+        {
+            "id": 24,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Jordan 4 Retro",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-White-University-Red-Product.jpg?fit=fill&bg=FFFFFF&w=1200&h=857&q=60&dpr=1&trim=color&updated_at=1738193358",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://images.stockx.com/images/Air-Jordan-4-Retro-Red-Thunder-Product.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1738193358"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEBIREREVEhUWFRYYFRcVGBUVEhUVFxUWFhoVFhYYHighGBolGxUVITEhJTUrLi4uFx81ODMvNygtLisBCgoKDg0NFQ8PFSsdFR0tKy0tKy0tLSstLSs3Li0rLSstKy0tLSsrLS0tLS03LTcrLSsrNys3LSsrLS0tNystN//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABgIDBAUHCAH/xABDEAACAQMBBAcEBwUGBwEAAAABAgADBBEhBRIxUQYHEyJBYYEycZGhFCNCUnKSwReCseHwM2JjotHSFUNTVLLC8ST/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDtMREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQKK1VUVndgqqCWJ0AAGSSeWJi7K2tQuVL29VaoHHd4j8SnUes5r1o9M9+hVoWxHYpVFGvWJAV6uN76PSOcsRjLHBA0GmZy7Zu3q9tVFa3qlHHI8Rx3WHAg8jkSweqIkP6vOnKbRplWUU7imAXQeyw4b6Z1xniPDI5yYSBERAREQEREBERAREQEREBERAREQEREBERAREQERMTa20qdtRqV6zBUQZJ0yfAKvNicADxJEDLkL60Ol1KytWQsxq1lZUSm25UxjBffGqKM+0NfAa6iIXfXFW7Ublui09/UEk1CgOq73ANjyOPOQnaOzbi/N5tFkastNt6pirT30TiFWn7W6i+7gTrrKIrcXLVWBbAA0RF0p0147qL9kfMnUknJlOgGBMlKFM6JUKtyqDGfIMNJhXVJ0OHUrnhyPmDwMCRdA9rtbbRtKinjVRGHNKjCmw+DE+8Cep55K6F2TXG0bOimpavTJ8lRg7H0VWPpPWpkCIiAkco9Mrdtots5d41FGr6dnvgZNMHOSwHpnI8Jkv0usFqii15RD727guMb3Dd3uGc6YzOBK7ptkim+H/4hhWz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"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E kuqe", "E zezë"],
+                "30": ["E kuqe"],
+                "32": ["E zezë"],
+                "34": ["E kuqe", "E zezë"]
+            }
+        },
+        {
+            "id": 25,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Nike Air Force 1",
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://m.media-amazon.com/images/I/71qL9cJh-SL._AC_SL400_.jpg",
+            "category": "",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://m.media-amazon.com/images/I/71qL9cJh-SL._AC_SL400_.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw329a2312/nk/c90/f/7/9/4/9/c90f7949_b685_485e_8602_23f1d079cd3a.jpg?sw=210&sh=210&sm=fit"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["E zezë"],
+                "41": ["E bardhë", "E zezë"],
+                "42": ["E zezë"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E bardhë"],
+                "45": ["E zezë"]
+            }
+        },
+        {
+            "id": 26,
+            "brand": "Nike",
+            "model": "Nike",
+            "name": "Nike Dunk Low",
+            "description": "Këpucë sportive me teknologjinë Air Max",
+            "price": 14500,
+            "image": "https://media.gq.com/photos/5ebd8feda46438436d8229c5/master/pass/benandjerrydunk-v2.jpg",
+            "category": "Sportive",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#B5B5B5",
+                    "image": "https://cdn.runrepeat.com/storage/gallery/product_content/25696/nike-dunk-low-fit-21438146-main.jpg"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://images.stockx.com/360/Nike-Dunk-Low-Retro-White-Black-2021/Images/Nike-Dunk-Low-Retro-White-Black-2021/Lv2/img01.jpg?w=480&q=60&dpr=1&updated_at=1644250003&h=320"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#166AF7",
+                    "image": "https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw2ca5be22/nk/e61/d/b/a/6/e/e61dba6e_5048_455e_a138_9876da6b734f.png"
+                }
+            ],
+            "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "38": ["E zezë"],
+                "39": ["E zezë", "Gri"],
+                "40": ["Blu", "Gri"],
+                "41": ["Blu", "E zezë"],
+                "42": ["Blu", "E zezë", "Gri"],
+                "43": ["Blu"],
+                "44": ["E zezë", "Blu"]
+            }
+        },
+        {
+            "id": 27,
+            "brand": "Adidas",
+            "model": "Adidas",
+            "name": "Adidas Ultraboost 22",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+            "category": "Vrapim",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Kafe",
+                    "code": "#BD3E00",
+                    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "name": "Jeshile",
+                    "code": "#228B22",
+                    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                },
+                {
+                    "name": "E kuqe",
+                    "code": "#FF0000",
+                    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["Kafe", "Jeshile", "E kuqe"],
+                "40": ["E kuqe", "Jeshile"],
+                "41": ["Kafe", "Jeshile"],
+                "42": ["E kuqe", "Jeshile"],
+                "43": ["Kafe", "Jeshile"],
+                "44": ["Kafe", "E kuqe"]
+            }
+        },
+        {
+            "id": 28,
+            "brand": "Puma",
+            "model": "Puma",
+            "name": "Puma RS-X",
+            "description": "Këpucë për fëmijë me stil retro",
+            "price": 9000,
+            "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390776/53/fnd/EEA/fmt/png/RS-X-Efekt-PRM-Sneakers",
+            "category": "Baby/Toddler Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E zezë",
+                    "code": "#FF0000",
+                    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/390776/53/fnd/EEA/fmt/png/RS-X-Efekt-PRM-Sneakers"
+                },
+                {
+                    "name": "E zezë & Portokalli",
+                    "code": "#000000",
+                    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_550,h_550/global/404328/04/sv01/fnd/EEA/fmt/png/RS-Surge-Vibrant-Sneakers-Unisex"
+                }
+            ],
+            "sizes": ["28", "30", "32", "34"],
+            "inStock": {
+                "28": ["E zezë & Portokalli", "E zezë"],
+                "30": ["E zezë & Portokalli"],
+                "32": ["E zezë"],
+                "34": ["E zezë & Portokalli", "E zezë"]
+            }
+        },
+        {
+            "id": 29,
+            "brand": "Puma",
+            "model": "Puma",
+            "name": "Suede Classic",
+            "description": "Këpucë trail racing me performancë të lartë",
+            "price": 26000,
+            "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_550,h_550/global/399781/27/sv01/fnd/EEA/fmt/png/Suede-Classic-Sneakers-Unisex",
+            "category": "Trail Racing Shoes",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "Gri",
+                    "code": "#808080",
+                    "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_550,h_550/global/399781/27/sv01/fnd/EEA/fmt/png/Suede-Classic-Sneakers-Unisex"
+                },
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://static.super-shop.com/1465338-puma-x-one-piece-suede-3-shoes-gray.jpg?t=fb"
+                }
+            ],
+            "sizes": ["40", "41", "42", "43", "44", "45"],
+            "inStock": {
+                "40": ["Gri"],
+                "41": ["Gri", "E bardhë"],
+                "42": ["E bardhë"],
+                "43": ["Gri", "E bardhë"],
+                "44": ["Gri"],
+                "45": ["E bardhë"]
+            }
+        },
+        {
+            "id": 30,
+            "brand": "Vans",
+            "model": "Vans",
+            "name": "Vans Sk8-Hi",
+            "description": "Këpucë vrapimi me teknologjinë Boost",
+            "price": 16000,
+            "image": "https://shopnicekicks.com/cdn/shop/products/4039b154bc513f4b95100c846aef33d4_6e5ec4c5-3ceb-4517-8614-86742716d981_800x.jpg?v=1592602870",
+            "category": "Vrapim",
+            "justIn": false,
+            "available": true,
+            "colors": [
+                {
+                    "name": "E bardhë",
+                    "code": "#FFFFFF",
+                    "image": "https://shopnicekicks.com/cdn/shop/products/4039b154bc513f4b95100c846aef33d4_6e5ec4c5-3ceb-4517-8614-86742716d981_800x.jpg?v=1592602870"
+                },
+                {
+                    "name": "E zezë",
+                    "code": "#000000",
+                    "image": "https://assets.vans.com/images/t_img/c_fill,g_center,f_auto,h_573,e_unsharp_mask:100,w_458/dpr_2.0/v1753917945/VN000D5IB8C-ALT1/Sk8Hi-Shoe-VANS-Black-White-ALT1.png"
+                },
+                {
+                    "name": "Blu",
+                    "code": "#4169E1",
+                    "image": "https://www.titus-shop.com/cdn/shop/files/showimage_1b077e4a-962b-4a7e-81b4-eb9a9d47354d.jpg?v=1713508535"
+                }
+            ],
+            "sizes": ["39", "40", "41", "42", "43", "44"],
+            "inStock": {
+                "39": ["E bardhë", "E zezë"],
+                "40": ["E bardhë", "Blu"],
+                "41": ["E zezë", "Blu"],
+                "42": ["E bardhë", "E zezë", "Blu"],
+                "43": ["E bardhë", "E zezë"],
+                "44": ["E zezë"]
+            }
+        }
+    ]
+}
